@@ -93,3 +93,7 @@ npm test
 ```
 
 The Node.js built-in test runner verifies the API with an isolated temporary data file; it does not modify `data/contacts.json`. No testing library needs to be installed.
+
+## AI usage statement
+
+ChatGPT was used to help adapt the Assignment 1 code to Express 5 and MVC, prepare the Postman collection, documentation and automated tests, and verify the implementation.
