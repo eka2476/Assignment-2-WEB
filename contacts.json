@@ -1,0 +1,47 @@
+[
+  {
+    "id": "f4f6391d-92b2-4b4e-b023-fac1b9364148",
+    "name": "Amina Lee",
+    "email": "amina@example.com",
+    "phone": "+77010000001",
+    "group": "family",
+    "createdAt": "2026-12-20T15:51:48.639Z",
+    "updatedAt": "2026-12-20T15:51:48.639Z"
+  },
+  {
+    "id": "5ed9b2eb-836e-4423-9a90-5da760e28256",
+    "name": "Dana Kim",
+    "email": "dana@example.com",
+    "phone": "+77010000002",
+    "group": "friends",
+    "createdAt": "2026-12-20T15:51:48.639Z",
+    "updatedAt": "2026-12-20T15:51:48.639Z"
+  },
+  {
+    "id": "2b3b24ec-e149-4464-9a77-549ed2bda5ae",
+    "name": "Arman Park",
+    "email": "arman@example.com",
+    "phone": "+77010000003",
+    "group": "work",
+    "createdAt": "2026-12-20T15:51:48.639Z",
+    "updatedAt": "2026-12-20T15:51:48.639Z"
+  },
+  {
+    "id": "51e2271b-a49d-4599-9c5f-cfb0848bf768",
+    "name": "Mira Song",
+    "email": "mira@example.com",
+    "phone": "+77010000004",
+    "group": "friends",
+    "createdAt": "2026-12-20T15:51:48.639Z",
+    "updatedAt": "2026-12-20T15:51:48.639Z"
+  },
+  {
+    "id": "013bfc1d-59e1-4fcf-8a8a-19ba6499b9f8",
+    "name": "Ali Chen",
+    "email": "ali@example.com",
+    "phone": "+77010000005",
+    "group": "family",
+    "createdAt": "2026-12-20T15:51:48.639Z",
+    "updatedAt": "2026-12-20T15:51:48.639Z"
+  }
+]
